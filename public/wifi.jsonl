@@ -1,0 +1,77 @@
+{"path": ["교육"], "name": "고등학교", "count": 0}
+{"path": ["교육"], "name": "대학", "count": 0}
+{"path": ["교육"], "name": "유치원", "count": 0}
+{"path": ["교육"], "name": "중학교", "count": 0}
+{"path": ["교육"], "name": "초등학교", "count": 0}
+{"path": ["교육"], "name": "학원", "count": 0}
+{"path": ["금융"], "name": "우체국", "count": 0}
+{"path": ["금융"], "name": "은행/저축", "count": 0}
+{"path": ["금융"], "name": "증권/보험", "count": 0}
+{"path": ["기타"], "name": "공공기관", "count": 0}
+{"path": ["기타"], "name": "기타", "count": 0}
+{"path": ["기타"], "name": "미용/목욕/마사지", "count": 0}
+{"path": ["기타"], "name": "사진관", "count": 0}
+{"path": ["기타"], "name": "세탁소", "count": 0}
+{"path": ["기타"], "name": "수리/건축/설비", "count": 0}
+{"path": ["기타"], "name": "예식/장례", "count": 0}
+{"path": ["기타"], "name": "이벤트", "count": 0}
+{"path": ["기타"], "name": "전문서비스", "count": 0}
+{"path": ["기타"], "name": "휴게소", "count": 0}
+{"path": ["동물"], "name": "동물병원", "count": 0}
+{"path": ["동물"], "name": "애완동물 서비스", "count": 0}
+{"path": ["동물"], "name": "애완동물 용품", "count": 0}
+{"path": ["문화/여가/스포츠"], "name": "문화센터", "count": 0}
+{"path": ["문화/여가/스포츠"], "name": "스포츠", "count": 0}
+{"path": ["문화/여가/스포츠"], "name": "여가/오락", "count": 0}
+{"path": ["문화/여가/스포츠"], "name": "예술/문화", "count": 0}
+{"path": ["문화/여가/스포츠"], "name": "학습/도서", "count": 0}
+{"path": ["소매업"], "name": "가구", "count": 0}
+{"path": ["소매업"], "name": "꽃집", "count": 0}
+{"path": ["소매업"], "name": "담배", "count": 0}
+{"path": ["소매업"], "name": "문구/회화/인쇄", "count": 0}
+{"path": ["소매업"], "name": "인테리어 소품", "count": 0}
+{"path": ["소매업"], "name": "건강식품", "count": 0}
+{"path": ["소매업"], "name": "건강용품", "count": 0}
+{"path": ["소매업"], "name": "의복/장신구", "count": 0}
+{"path": ["소매업"], "name": "자동차/오토바이", "count": 0}
+{"path": ["소매업"], "name": "전자제품/휴대폰", "count": 0}
+{"path": ["소매업"], "name": "대형마트", "count": 0}
+{"path": ["소매업"], "name": "면세점", "count": 0}
+{"path": ["소매업"], "name": "백화점", "count": 0}
+{"path": ["소매업"], "name": "슈퍼마켓", "count": 0}
+{"path": ["소매업"], "name": "식료품/정육점", "count": 0}
+{"path": ["소매업"], "name": "아울렛/쇼핑센터", "count": 0}
+{"path": ["소매업"], "name": "종합생활용품", "count": 0}
+{"path": ["소매업"], "name": "편의점", "count": 0}
+{"path": ["소매업"], "name": "드러그스토어", "count": 0}
+{"path": ["소매업"], "name": "향초/비누", "count": 0}
+{"path": ["소매업"], "name": "화장품", "count": 0}
+{"path": ["숙박업"], "name": "콘도/리조트", "count": 0}
+{"path": ["숙박업"], "name": "호텔", "count": 0}
+{"path": ["운송/교통"], "name": "공항", "count": 0}
+{"path": ["운송/교통"], "name": "기차역", "count": 0}
+{"path": ["운송/교통"], "name": "버스터미널", "count": 0}
+{"path": ["운송/교통"], "name": "주유소", "count": 0}
+{"path": ["운송/교통"], "name": "지하철역", "count": 0}
+{"path": ["운송/교통"], "name": "충전소", "count": 0}
+{"path": ["운송/교통"], "name": "항구", "count": 0}
+{"path": ["육아"], "name": "놀이방/어린이집/보육시설", "count": 0}
+{"path": ["육아"], "name": "유아용품", "count": 0}
+{"path": ["육아"], "name": "유아의류", "count": 0}
+{"path": ["육아"], "name": "키즈카페", "count": 0}
+{"path": ["음식점/주점"], "name": "분식", "count": 0}
+{"path": ["음식점/주점"], "name": "음료", "count": 0}
+{"path": ["음식점/주점"], "name": "음식점/주점", "count": 0}
+{"path": ["음식점/주점"], "name": "제과제빵/디저트/떡", "count": 0}
+{"path": ["음식점/주점"], "name": "주점", "count": 0}
+{"path": ["음식점/주점"], "name": "패스트푸드/피자/치킨", "count": 0}
+{"path": ["의료/보건"], "name": "병원", "count": 0}
+{"path": ["의료/보건"], "name": "약국", "count": 0}
+{"path": ["의료/보건"], "name": "의료기기", "count": 0}
+{"path": ["의료/보건"], "name": "한약재", "count": 0}
+{"path": ["의료/보건"], "name": "건강 보조식품", "count": 0}
+{"path": ["의료/보건"], "name": "노인요양 시설", "count": 0}
+{"path": ["의료/보건"], "name": "지압/침술원/뜸", "count": 0}
+{"path": ["브랜드별"], "name": "브랜드 지정가능", "count": 0}
+{"path": ["매장별"], "name": "매장지정가능", "count": 0}
+{"path": ["지역별(도/시/구, 상권)"], "name": "지역지정가능", "count": 0}
